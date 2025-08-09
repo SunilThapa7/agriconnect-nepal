@@ -1,0 +1,307 @@
+{
+  "common": {
+    "home": "Home",
+    "weather": "Weather",
+    "cropPrices": "Crop Prices",
+    "govSchemes": "Government Schemes",
+    "training": "Training",
+    "cropPlanner": "Crop Planner",
+    "ecommerce": "E-Commerce",
+    "contact": "Contact",
+    "community": "Community",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "cart": "Cart",
+    "checkout": "Checkout",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "header": {
+    "title": "AgriConnect Nepal",
+    "tagline": "Empowering Farmers",
+    "language": {
+      "nepali": "नेपाली",
+      "english": "English"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Digital Solutions for Nepal's Farmers",
+      "subtitle": "Access weather forecasts, market prices, training resources, and connect with agricultural experts - all in one place.",
+      "cta1": "View Social Feed",
+      "cta2": "Plan Your Crops"
+    },
+    "services": {
+      "title": "Our Services",
+      "weather": {
+        "title": "Weather Forecast",
+        "description": "Accurate weather forecasts tailored for agriculture"
+      },
+      "prices": {
+        "title": "Crop Price Tracker",
+        "description": "Stay updated with real-time market prices for your crops"
+      },
+      "schemes": {
+        "title": "Government Schemes",
+        "description": "Access government support programs and subsidies"
+      },
+      "planner": {
+        "title": "Crop Planner",
+        "description": "Plan your farming calendar with personalized recommendations"
+      }
+    },
+    "community": {
+      "title": "Farmer Community Feed",
+      "subtitle": "Connect with fellow farmers, share your experiences, and learn from the community. See what's happening in farms across Nepal.",
+      "viewFull": "View Full Social Feed"
+    },
+    "cta": {
+      "title": "Join Thousands of Nepali Farmers",
+      "subtitle": "Create a free account to get personalized recommendations, save your preferences, and connect with other farmers.",
+      "button": "Register Now"
+    }
+  },
+  "weather": {
+    "title": "Weather Forecast",
+    "subtitle": "Get up-to-date weather information for agricultural planning.",
+    "selectLocation": "Select Location",
+    "currentWeather": "Current Weather",
+    "todaysForecast": "Today's Forecast",
+    "sevenDayForecast": "7-Day Forecast",
+    "agriculturalInfo": "Agricultural Weather Information",
+    "currentConditions": "Current Conditions",
+    "cropConditions": "Crop Conditions",
+    "soilMoisture": "Soil Moisture",
+    "rainfallForecast": "Rainfall Forecast",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "feelsLike": "Feels Like",
+    "precipitation": "Precipitation",
+    "weatherAlert": "Weather Alert",
+    "alerts": {
+      "title": "Agricultural Weather Alerts",
+      "description": "Receive SMS alerts for important weather changes that may affect your crops. Get timely notifications about rainfall, temperature changes, and extreme weather events.",
+      "subscribe": "Subscribe to Alerts",
+      "placeholder": "Enter your mobile number"
+    }
+  },
+  "cropPrices": {
+    "title": "Crop Price Information",
+    "subtitle": "Current market prices of agricultural products across Nepal. Updated daily.",
+    "currentPrices": "Current Prices",
+    "marketOverview": "Market Overview",
+    "priceAlerts": "Price Alerts",
+    "priceTrend": "Price Trend",
+    "crop": "Crop",
+    "category": "Category",
+    "market": "Market",
+    "price": "Price",
+    "change": "Change",
+    "history": "History",
+    "date": "Date",
+    "lastUpdated": "Last Updated",
+    "selectCrop": "Select Crop",
+    "targetPrice": "Target Price",
+    "mobileNumber": "Mobile Number for SMS Alerts",
+    "setPriceAlert": "Set Price Alert",
+    "allMarkets": "All Markets",
+    "allCategories": "All Categories"
+  },
+  "ecommerce": {
+    "title": "Agricultural Supplies",
+    "subtitle": "Shop for high-quality tools, seeds, and supplies for your farm.",
+    "filters": "Filters",
+    "searchProducts": "Search products...",
+    "categories": "Categories",
+    "allProducts": "All Products",
+    "priceRange": "Price Range",
+    "rating": "Rating",
+    "availability": "Availability",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "applyFilters": "Apply Filters",
+    "sortBy": "Sort by",
+    "popularity": "Popularity",
+    "priceLowToHigh": "Price: Low to High",
+    "priceHighToLow": "Price: High to Low",
+    "addedToCart": "added to cart!",
+    "failedToAdd": "Failed to add item to cart",
+    "loadMore": "Load More Products",
+    "marketplace": {
+      "title": "E-Marketplace",
+      "description": "Sell your produce directly to buyers online. Coming soon!",
+      "notify": "Get Notified"
+    }
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "items": "items",
+    "item": "item",
+    "clearCart": "Clear Cart",
+    "clearing": "Clearing...",
+    "empty": {
+      "title": "Your cart is empty",
+      "description": "Looks like you haven't added any agricultural supplies to your cart yet. Start shopping to find the best tools and seeds for your farm.",
+      "continueShopping": "Continue Shopping",
+      "checkPrices": "Check Crop Prices"
+    },
+    "cartItems": "Cart Items",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "delivery": "Delivery",
+    "total": "Total",
+    "proceedToCheckout": "Proceed to Checkout",
+    "signInFaster": "Sign in for faster checkout",
+    "haveAccount": "Have an account?",
+    "deliveryInfo": "Delivery Information",
+    "standardDelivery": "Standard Delivery",
+    "expressDelivery": "Express Delivery",
+    "secureCheckout": "Secure checkout with SSL encryption",
+    "removeItem": "Remove item",
+    "saveForLater": "Save for later"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "steps": {
+      "account": "Account",
+      "shipping": "Shipping",
+      "payment": "Payment"
+    },
+    "guestCheckout": "Guest Checkout",
+    "shippingAddress": "Shipping Address",
+    "deliveryOptions": "Delivery Options",
+    "paymentMethod": "Payment Method",
+    "fullName": "Full Name",
+    "emailAddress": "Email Address",
+    "phoneNumber": "Phone Number",
+    "address": "Address",
+    "city": "City",
+    "postalCode": "Postal Code",
+    "continueAsGuest": "Continue as Guest",
+    "creatingAccount": "Creating Account...",
+    "alreadyHaveAccount": "Already have an account?",
+    "signInInstead": "Sign in instead",
+    "standardDelivery": "Standard Delivery",
+    "expressDelivery": "Express Delivery",
+    "businessDays": "business days",
+    "cashOnDelivery": "Cash on Delivery",
+    "payWhenReceive": "Pay when you receive your order",
+    "digitalWallet": "Digital wallet payment",
+    "couponCode": "Coupon Code",
+    "enterCouponCode": "Enter coupon code",
+    "apply": "Apply",
+    "applied": "applied",
+    "placeOrder": "Place Order",
+    "processing": "Processing...",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "delivery": "Delivery",
+    "discount": "Discount",
+    "total": "Total"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in to your account",
+      "subtitle": "Or create a new account",
+      "emailAddress": "Email address",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot your password?",
+      "signIn": "Sign in",
+      "signingIn": "Signing in...",
+      "demoAccounts": "Demo Accounts",
+      "demoAdmin": "Demo Admin Account",
+      "demoFarmer": "Demo Farmer Account",
+      "enterEmail": "Enter your email",
+      "enterPassword": "Enter your password"
+    },
+    "register": {
+      "title": "Create your account",
+      "subtitle": "Already have an account? Sign in here",
+      "fullName": "Full Name",
+      "emailAddress": "Email address",
+      "phoneNumber": "Phone Number",
+      "address": "Address",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "createPassword": "Create a password",
+      "confirmYourPassword": "Confirm your password",
+      "passwordStrength": {
+        "weak": "Weak",
+        "fair": "Fair",
+        "good": "Good",
+        "strong": "Strong"
+      },
+      "agreeToTerms": "I agree to the Terms of Service and Privacy Policy",
+      "createAccount": "Create Account",
+      "creatingAccount": "Creating Account...",
+      "benefits": "Benefits of joining",
+      "benefitsList": {
+        "exclusive": "Access to exclusive agricultural content",
+        "recommendations": "Personalized crop recommendations",
+        "community": "Connect with farming community",
+        "alerts": "Price alerts and market updates"
+      },
+      "enterFullName": "Enter your full name",
+      "enterEmail": "Enter your email",
+      "enterAddress": "Enter your address"
+    }
+  },
+  "widgets": {
+    "weather": {
+      "title": "Weather Forecast",
+      "viewDetails": "View Details",
+      "forecast3Day": "3-Day Forecast"
+    },
+    "cropPrices": {
+      "title": "Today's Crop Prices",
+      "viewAll": "View All",
+      "seeHistorical": "See historical price trends"
+    },
+    "govNotices": {
+      "title": "Government Notices",
+      "viewAll": "View All",
+      "viewAllSchemes": "View all schemes",
+      "getSMSAlerts": "Get SMS Alerts"
+    },
+    "dailyTip": {
+      "title": "Tip of the Day",
+      "seeMoreTips": "See More Tips"
+    },
+    "farmerStory": {
+      "title": "Success Story",
+      "readFullStory": "Read Full Story",
+      "featured": "Featured"
+    }
+  },
+  "footer": {
+    "tagline": "Empowering Nepali farmers with digital tools for sustainable agriculture and economic growth.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contactUs": "Contact Us",
+    "copyright": "All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "cookiePolicy": "Cookie Policy",
+    "mobileApp": "Mobile App (Coming Soon)"
+  }
+}
